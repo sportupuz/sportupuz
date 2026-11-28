@@ -1,47 +1,48 @@
-<!-- Yuqori Banner (Typing SVG) -->
+<!-- Yuqori Neon Banner -->
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Assalomu+alaykum!+SportUp+UZ+sahifasiga+xush+kelibsiz;Frontend+%26+3D+Web+Developer;SportUp+%E2%80%94+Halollik+Foydadan+Ustun!" alt="Typing SVG" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:ff0033&height=210&section=header&text=SPORTUP%20UZ&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Halollik%20Foydadan%20Ustun!%20%7C%20Frontend%20%26%203D%20Web%20Developer&descAlignY=60&descSize=18&animation=twinkling" />
 </div>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sportupuz&label=Tashriflar&color=0e75b6&style=for-the-badge" alt="Visitor Count" />
+  <img src="https://komarev.com/ghpvc/?username=sportupuz&label=PROFILGA+TASHRIFLAR&color=ff0033&style=for-the-badge" alt="Visitor Count" />
   <a href="https://sportupuz.github.io/sportup" target="_blank">
-    <img src="https://img.shields.io/badge/Saytga_o'tish-SportUp_UZ-ff0033?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Website" />
+    <img src="https://img.shields.io/badge/ONLAYN_DO'KON-SPORTUP_UZ-00d2ff?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Website" />
+  </a>
+  <a href="https://t.me/sportupuz_bot" target="_blank">
+    <img src="https://img.shields.io/badge/TELEGRAM_BOT-@sportupuz__bot-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
 </p>
 
 ---
 
-### 🚀 Loyiha va texnologiyalar haqida
-- ⚽ **SportUp** — O‘zbekistondagi sifatli butsilar, sport kiyimlari va aksessuarlar onlayn do‘koni.
-- 💻 **Yo‘nalish:** Zamonaviy veb-saytlar, 3D interfeyslar va Telegram botlar yaratish.
-- 🌐 **Veb-sayt:** [sportupuz.github.io/sportup](https://sportupuz.github.io/sportup)
+### ⚡ Loyiha va Yo‘nalishlar
+
+- ⚽ **SportUp UZ** — O‘zbekistondagi sifatli futbol butsilari, sport kiyimlari, to‘plar va sport ozuqalari onlayn do‘koni.
+- 🎨 **Web & 3D Dizayn** — Dark-mode interfeyslar, 3D animatsiyalar va tezkor veb-saytlar yaratish.
+- 🤖 **Avtomatlashtirish** — Telegram botlar va onlayn buyurtma tizimlari.
 
 ---
 
-### 📊 GitHub Statistika va Tillar
+### 🛠️ Texnologiyalar (Tech Stack)
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=sportupuz&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=00f7ff"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sportupuz&layout=compact&langs_count=6&theme=tokyonight&border_color=00f7ff"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sportupuz&theme=tokyonight&border=00f7ff" alt="GitHub Streak" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,threejs,github,vscode,firebase,netlify,vercel&theme=dark" alt="Tech Stack" />
 </div>
 
 ---
 
-### 🏆 GitHub Yutuqlar (Trophies)
+### 📊 GitHub Statistika
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=sportupuz&theme=tokyonight&no-frame=false&no-bg=false&margin-w=4&column=6" alt="Trophies" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=sportupuz&show_icons=true&theme=radical&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sportupuz&layout=compact&theme=radical&hide_border=true" />
 </div>
 
----
-
-### 📈 Faollik grafigi (Contribution Graph)
-
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sportupuz&theme=tokyo-night&bg_color=1a1b27&color=00f7ff&line=ff0055&point=ffffff&area=true&hide_border=true" alt="Activity Graph" />
+  <img src="https://streak-stats.demolab.com?user=sportupuz&theme=radical&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<!-- Pastki Banner -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0033,50:302b63,100:0f0c29&height=120&section=footer" />
 </div>
